@@ -61,5 +61,5 @@ git init
 git branch -m main
 git add .
 git commit -m "Initial commit: Zen Garden + Pages workflow"
-git remote add origin https://github.com/Nek/zen-garden-voxel.git
+git remote add origin git@github.com:Nek/zen-garden-voxel.git
 git push -u origin main
